@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b10"/>
+      <stop offset="100%" stop-color="#15151f"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="50%" stop-color="#c14fd6"/>
+      <stop offset="100%" stop-color="#3ce7d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="120" y="245" width="22" height="60" rx="8" fill="url(#g)"/>
+  <rect x="160" y="205" width="22" height="140" rx="8" fill="url(#g)"/>
+  <rect x="200" y="225" width="22" height="100" rx="8" fill="url(#g)"/>
+  <rect x="240" y="265" width="22" height="40" rx="8" fill="url(#g)"/>
+  <text x="120" y="420" font-family="Manrope, sans-serif" font-size="84" font-weight="800" fill="#ffffff">WaveSync</text>
+  <text x="120" y="470" font-family="Inter, sans-serif" font-size="28" fill="#a3a3b3">Stream music & videos, beautifully.</text>
+</svg>
